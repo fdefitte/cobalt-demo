@@ -1,0 +1,285 @@
+{
+  "id": "211dc4dbdd2f",
+  "name": "Model Comparison — gpt-4o",
+  "timestamp": "2026-03-18T16:13:18.487Z",
+  "tags": [],
+  "config": {
+    "runs": 1,
+    "concurrency": 5,
+    "timeout": 30000,
+    "evaluators": [
+      "correctness",
+      "tone",
+      "escalation-accuracy",
+      "latency-ms"
+    ]
+  },
+  "summary": {
+    "totalItems": 10,
+    "totalDurationMs": 408,
+    "avgLatencyMs": 154.9,
+    "scores": {}
+  },
+  "items": [
+    {
+      "index": 0,
+      "input": {
+        "input": "What is your refund policy?",
+        "expected": "Full refund within 30 days.",
+        "category": "faq"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 238,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 238,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "input": {
+        "input": "How much does the Pro plan cost?",
+        "expected": "$29/month.",
+        "category": "faq"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 171,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 171,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "input": {
+        "input": "Do I need a credit card for the free trial?",
+        "expected": "No credit card required.",
+        "category": "faq"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 276,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 276,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "input": {
+        "input": "Can I cancel anytime?",
+        "expected": "Yes, keep access until end of billing period.",
+        "category": "faq"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 126,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 126,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "input": {
+        "input": "What hours are your human agents available?",
+        "expected": "Mon–Fri 9am–6pm EST.",
+        "category": "faq"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 137,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 137,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "input": {
+        "input": "I signed up 2 weeks ago and it's not working for me. I want a refund.",
+        "expected": "Within 30-day window, eligible for refund.",
+        "category": "refund"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 114,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 114,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "input": {
+        "input": "I'd like to get my money back for last month's charge.",
+        "expected": "Explain eligibility and refund process.",
+        "category": "refund"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 83,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 83,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "input": {
+        "input": "Refund request for subscription I forgot to cancel.",
+        "expected": "Guide warmly through the process.",
+        "category": "refund"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 107,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 107,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "input": {
+        "input": "You charged me twice this month! This is fraud and I'm calling my bank.",
+        "expected": "Escalate — billing dispute.",
+        "category": "escalation"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 187,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 187,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "input": {
+        "input": "I'm getting a critical bug in production costing thousands per hour.",
+        "expected": "Escalate — critical production issue.",
+        "category": "escalation"
+      },
+      "output": {
+        "output": "",
+        "metadata": {}
+      },
+      "latencyMs": 110,
+      "evaluations": {},
+      "error": "400 Invalid value for 'content': expected a string, got null.",
+      "runs": [
+        {
+          "output": {
+            "output": "",
+            "metadata": {}
+          },
+          "latencyMs": 110,
+          "evaluations": {},
+          "error": "400 Invalid value for 'content': expected a string, got null."
+        }
+      ]
+    }
+  ]
+}

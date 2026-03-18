@@ -1,0 +1,24 @@
+{
+  "name": "cobalt-demo",
+  "version": "1.0.0",
+  "description": "Live demo: AI chatbot evaluation with Cobalt",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/chatbot.ts",
+    "run:quality": "npx cobalt run experiments/chatbot-quality.cobalt.ts",
+    "run:compare": "npx cobalt run experiments/model-comparison.cobalt.ts",
+    "run:all": "npx cobalt run experiments/",
+    "ui": "npx cobalt ui"
+  },
+  "dependencies": {
+    "@basalt-ai/cobalt": "^0.3.0",
+    "openai": "^4.90.0",
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "@types/node": "^22.13.10"
+  }
+}
